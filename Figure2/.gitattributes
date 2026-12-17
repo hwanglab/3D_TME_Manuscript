@@ -1,0 +1,2 @@
+# no Git LFS: the network weights (data/checkpoints/*.pt) and the raw TCF files are on the BioImage Archive
+# (python -m fig2repro.download, README 'Data')

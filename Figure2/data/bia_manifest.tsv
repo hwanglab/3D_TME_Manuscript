@@ -1,0 +1,16 @@
+bia_path	kind	size_bytes	md5
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP01.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP02.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP03.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP04.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP05.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP06.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP07.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP08.TCF	tcf	102662435882	
+TCF/GC351_post_entire/261109.150021.GC351_post_rerescan.001.Group1.A1R1.TP09.TCF	tcf	102662435882	
+TCF/GC351_rescan_after_decross/261026.100401.Thick_CBP_Decross.009.Group1.A1R1.S009.TCF	s009_tcf	1900216734	0426d693887001a55010790642650094
+checkpoints/s009_vdapi_base_unext.pt	checkpoint	103248463	e826c3a3af59fe7bc94d9d909633fbab
+checkpoints/s009_virtual_cbp_unet.pt	checkpoint	7759787	dfcf281efe1067124b8941fccb34e5f5
+checkpoints/s009_virtual_cd45_unext.pt	checkpoint	103248741	d65daed7f8cfaf6343e76351db2287a0
+checkpoints/vcollagen_unet_finetuned.pt	checkpoint	7759563	2b91d3aaf4befba0143e660d47e0a23f
+checkpoints/vdapi_unext_finetuned.pt	checkpoint	103251318	4bd7a5df41437cfe5202e7368060b5f1

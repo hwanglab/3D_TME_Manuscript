@@ -1,0 +1,25 @@
+# Main environment: runs the notebook (all steps except the u-Segment3D fusion).
+# Versions are the ones the published figure was made with.
+name: fig2repro
+channels: [conda-forge, defaults]
+dependencies:
+  - python=3.10
+  - numpy=1.26.4
+  - scipy=1.15.3
+  - scikit-image=0.25.2
+  - pandas=2.0.3
+  - pyarrow=16.1.0
+  - matplotlib=3.8.4
+  - h5py=3.8.0
+  - tifffile
+  - pillow                 # PIL: H&E image, CT-FIRE figure crops
+  - networkx               # fiber graphs
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+      - skan==0.13.1
+      - torch==2.7.0          # CUDA build recommended (vDAPI / vCollagen inference)
+      - timm==1.0.14          # layers used by the UNeXt network
+      - tensorflow==2.11.0    # StarDist backend
+      - stardist==0.8.5

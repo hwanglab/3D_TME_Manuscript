@@ -1,0 +1,13 @@
+# Second environment: only for the u-Segment3D 2D->3D fusion (fig2repro/useg3d_worker.py, called from step 9).
+# Kept separate because u-Segment3D's pinned dependencies conflict with TensorFlow / StarDist in the main environment.
+# Point the notebook to its python with FIG2_USEG3D_PYTHON=/path/to/envs/u_Segment3D_env/bin/python
+name: u_Segment3D_env
+channels: [conda-forge, defaults]
+dependencies:
+  - python=3.9
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - scikit-image=0.24.0
+  - pip
+  - pip:
+      - u-Segment3D==0.1.3    # https://github.com/DanuserLab/u-segment3D

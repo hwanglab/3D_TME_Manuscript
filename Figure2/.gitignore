@@ -1,0 +1,10 @@
+# outputs of a run (figures, tables, executed notebook) - regenerate with the notebook
+outputs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# downloaded from the BioImage Archive (python -m fig2repro.download); the *_trainlog.json files stay in git
+data/checkpoints/*.pt
+*.part
+# upload helper files written by scripts/make_bia_manifest.py
+bia_upload/

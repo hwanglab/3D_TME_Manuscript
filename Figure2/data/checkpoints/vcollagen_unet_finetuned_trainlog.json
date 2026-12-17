@@ -1,0 +1,44 @@
+{
+ "kind": "vcbp",
+ "start": "/media/hwangt_share/HT_Data/AMS47004_Normal/Xenium_slide_DAPI_CBP_WGA/CBP_enhance_model/decross_GC351/net_virtual.pt",
+ "label": "lab_fitc",
+ "pos_frac": 0.15154627082426209,
+ "pos_weight": 5.598644721252376,
+ "iters": 3000,
+ "bs": 4,
+ "lr": 0.0001,
+ "val_dice_before": 0.3722412055897689,
+ "best_val_dice": 0.5715658372848721,
+ "history": [
+  {
+   "it": 500,
+   "loss": 1.967350959777832,
+   "val_dice": 0.4019821201421377
+  },
+  {
+   "it": 1000,
+   "loss": 1.7311608791351318,
+   "val_dice": 0.4869789538947766
+  },
+  {
+   "it": 1500,
+   "loss": 2.023411273956299,
+   "val_dice": 0.37718838504272006
+  },
+  {
+   "it": 2000,
+   "loss": 1.8919892311096191,
+   "val_dice": 0.5715658372848721
+  },
+  {
+   "it": 2500,
+   "loss": 1.7334240674972534,
+   "val_dice": 0.4903191971018844
+  },
+  {
+   "it": 3000,
+   "loss": 1.728748083114624,
+   "val_dice": 0.5116297200763302
+  }
+ ]
+}

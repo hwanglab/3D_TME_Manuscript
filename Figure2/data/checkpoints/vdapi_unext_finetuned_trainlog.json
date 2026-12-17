@@ -1,0 +1,44 @@
+{
+ "kind": "vdapi",
+ "start": "/media/hwangt_share/Projects/3d_tumor_modeling/stomach/2.GC351_50um_FL_CBP_CD45/code/11_pipeline_vs/pipeline/vs/ckpt/finetune_base/ckpts/best.pth",
+ "label": "lab_dapi",
+ "pos_frac": 0.19611249373773626,
+ "pos_weight": 4.099114191762371,
+ "iters": 3000,
+ "bs": 4,
+ "lr": 0.0001,
+ "val_dice_before": 0.3344899935297123,
+ "best_val_dice": 0.5280238098185516,
+ "history": [
+  {
+   "it": 500,
+   "loss": 1.4589074850082397,
+   "val_dice": 0.5260317775805242
+  },
+  {
+   "it": 1000,
+   "loss": 1.5313200950622559,
+   "val_dice": 0.513205152073344
+  },
+  {
+   "it": 1500,
+   "loss": 1.5439867973327637,
+   "val_dice": 0.5259765556799086
+  },
+  {
+   "it": 2000,
+   "loss": 1.3895978927612305,
+   "val_dice": 0.5209898252978464
+  },
+  {
+   "it": 2500,
+   "loss": 1.331716537475586,
+   "val_dice": 0.5177359289717139
+  },
+  {
+   "it": 3000,
+   "loss": 1.4180623292922974,
+   "val_dice": 0.5280238098185516
+  }
+ ]
+}

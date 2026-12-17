@@ -1,0 +1,9 @@
+roi,region,field,window_row,window_col
+1,tumor,TP08,26,4
+2,tumor,TP07,32,30
+3,tumor,TP06,28,17
+4,tumor,TP01,6,18
+5,non-tumor,TP09,18,17
+6,non-tumor,TP04,3,26
+7,non-tumor,TP02,15,21
+8,non-tumor,TP03,33,30
